@@ -1,2 +1,15 @@
-# fheroes2maps
-A series of original maps created for fheroes2
+# The Cartographer's Collection: Original Maps for fheroes2
+
+The Cartographer's Collection is a series of original maps created for [fheroes2](https://ihhub.github.io/fheroes2/).
+
+Designed to take advantage of the improved AI in fheroes2, they are balanced maps with an emphasis on replayability, exploration, and map control.
+
+[Read the full documentation](https://example.com/)
+
+## Map 1: Fjords
+- [Fjords documentation](https://example.com/)
+- [Fjords download](https://example.com/)
+
+## Map 2: Islands
+- [Islands documentation](https://example.com/)
+- [Islands download](https://example.com/)
