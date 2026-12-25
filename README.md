@@ -13,3 +13,6 @@ Designed to take advantage of the improved AI in fheroes2, they are balanced map
 ## Map 2: Islands
 - [Islands documentation](https://blackscape.github.io/fheroes2maps/islands.html)
 - [Islands download](https://github.com/blackscape/fheroes2maps/raw/refs/heads/main/maps/Islands.fh2m)
+
+## Contact
+[cartographer@blackscape.ca](mailto:cartographer@blackscape.ca)
