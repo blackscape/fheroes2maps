@@ -8,8 +8,8 @@ Designed to take advantage of the improved AI in fheroes2, they are balanced map
 
 ## Map 1: Fjords
 - [Fjords documentation](https://example.com/)
-- [Fjords download](https://raw.githubusercontent.com/blackscape/fheroes2maps/raw/refs/heads/main/maps/Fjords.fh2m)
+- [Fjords download](https://github.com/blackscape/fheroes2maps/raw/refs/heads/main/maps/Fjords.fh2m)
 
 ## Map 2: Islands
 - [Islands documentation](https://example.com/)
-- [Islands download](https://raw.githubusercontent.com/blackscape/fheroes2maps/raw/refs/heads/main/maps/Islands.fh2m)
+- [Islands download](https://github.com/blackscape/fheroes2maps/raw/refs/heads/main/maps/Islands.fh2m)
